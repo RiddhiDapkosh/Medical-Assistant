@@ -1,11 +1,5 @@
 # 📅 AI Medical Assistant Chatbot — RAG-based Application
 
-![Medical Assistant Thumbnail](./assets/medicalAssistant.png)
-
-> 🎥 **Watch the full project walkthrough:** [YouTube Video](https://youtu.be/BOhKnkrr4Yc)
->
-> 🗂️ **Architecture PDF:** [View Architecture](./assets/MedicalAssistant.pdf)
-
 ---
 
 ## 🧠 Project Overview
@@ -33,8 +27,6 @@ Retrieved Docs
    ↓
 LLM-generated Answer
 ```
-
-For a detailed view, refer to the **[MedicalAssistant.pdf](./assets/MedicalAssistant.pdf)**
 
 ---
 
@@ -140,62 +132,10 @@ POST /ask/ --- Ask a question --- Form field: `question`
 
 ---
 
-## ⚡ Quick Setup
-
-```bash
-# Clone the repo
-$ git clone https://github.com/snsupratim/medicalAssistant.git
-$ cd medicalAssistant/server
-
-# Create virtual env
-$ uv venv
-$ .venv/bin/activate  # Windows: venv\Scripts\activate
-
-# Install dependencies
-$ uv pip install -r requirements.txt
-
-# Set environment variables (.env)
-GOOGLE_API_KEY=...
-GROQ_API_KEY=...
-PINECONE_API_KEY=...
-
-# Run the server
-$ uvicorn main:app --reload --port 8000
-
-
-$ cd medicalAssistant/client
-
-# Create virtual env
-$ uv venv
-$ .venv/bin/activate  # Windows: venv\Scripts\activate
-
-# Install dependencies
-$ uv pip install -r requirements.txt
-
-# Run the server
-$ streamlit run app.py
-```
-
----
-
 ## 🌐 Deployment
 
 - Hosted on [Render](https://render.com)
-- Configure `start command` as:
 
-  ```bash
-  uvicorn main:app --host 0.0.0.0 --port 10000
-  ```
 
----
-
-## 🌟 Credits
-
-- Built by Supratim Nag
-- Inspired by LangChain, Groq, Pinecone, and FastAPI ecosystems
-
----
-
-## 🎉 License
 
 This project is licensed under the MIT License.
