@@ -1,6 +1,5 @@
 # 📅 AI Medical Assistant Chatbot — RAG-based Application
 
----
 
 ## 🧠 Project Overview
 
@@ -51,17 +50,6 @@ LLM-generated Answer
 | Framework  | LangChain                  |
 | Backend    | FastAPI                    |
 | Deployment | Render                     |
-
----
-
-## 📚 API Endpoints
-
-```http
-POST /upload_pdfs/ --- Upload one or more PDF files
-
-POST /ask/ --- Ask a question --- Form field: `question`
-
-```
 
 ---
 
